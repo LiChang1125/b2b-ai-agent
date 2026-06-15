@@ -62,3 +62,7 @@ The skill expects the host agent environment to expose these tools:
 - `handoff_to_human(lead_id, reason, urgency)`
 
 The local scripts do not call live systems. They provide deterministic helpers and tests for the skill's workflow rules.
+
+## Contact Me
+-lchang1125@163.com
+
