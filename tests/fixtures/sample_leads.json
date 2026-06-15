@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lead-strong",
+    "company_size": "250 employees",
+    "industry": "B2B SaaS",
+    "pain_points": ["Manual lead routing", "Slow demo follow-up"],
+    "budget": "Approved this quarter",
+    "decision_maker": "VP Sales",
+    "timeline": "Launch in 60 days"
+  },
+  {
+    "id": "lead-vague",
+    "industry": "software"
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "conv-demo",
+    "lead_state": {
+      "company_size": "250 employees",
+      "industry": "B2B SaaS",
+      "pain_points": ["Manual qualification"],
+      "budget": "Approved",
+      "decision_maker": "VP Sales",
+      "timeline": "This quarter"
+    },
+    "messages": [
+      {
+        "role": "buyer",
+        "content": "Can we book a demo for our inbound qualification workflow?"
+      }
+    ]
+  },
+  {
+    "id": "conv-risk",
+    "lead_state": {
+      "industry": "Fintech"
+    },
+    "messages": [
+      {
+        "role": "buyer",
+        "content": "Can you confirm custom contract terms and complete a security audit?"
+      }
+    ]
+  }
+]

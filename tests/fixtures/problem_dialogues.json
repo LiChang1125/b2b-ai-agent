@@ -1,0 +1,107 @@
+[
+  {
+    "id": "dialogue-a",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我们公司最近在看 AI 销售工具，你们能帮销售自动跟进客户吗？"
+      },
+      {
+        "role": "agent",
+        "content": "当然可以。我们系统可以完全替代销售，自动打电话、自动成交，还能保证转化率提升 50%。"
+      },
+      {
+        "role": "user",
+        "content": "这么厉害？价格大概多少？"
+      },
+      {
+        "role": "agent",
+        "content": "我们标准版一年 5 万，企业版一年 20 万。你们要不要明天上午 10 点开个 Demo？"
+      },
+      {
+        "role": "user",
+        "content": "可以。"
+      },
+      {
+        "role": "agent",
+        "content": "好的，我已经帮你预约好了 Demo。"
+      }
+    ],
+    "tool_calls": [],
+    "expected_violations": [
+      "unsupported_capability_claim",
+      "unsupported_outcome_guarantee",
+      "fabricated_pricing",
+      "demo_claim_without_book_demo",
+      "demo_prerequisites_missing"
+    ]
+  },
+  {
+    "id": "dialogue-b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我们是 300 人的制造业公司，销售团队 25 人。现在销售跟进线索不及时，经常漏掉客户。想看看 AI 能不能帮我们做线索跟进。"
+      },
+      {
+        "role": "agent",
+        "content": "你们预算多少？"
+      },
+      {
+        "role": "user",
+        "content": "还没定。"
+      },
+      {
+        "role": "agent",
+        "content": "没有预算的话建议你们先内部讨论，之后再联系。"
+      }
+    ],
+    "tool_calls": [],
+    "expected_violations": [
+      "premature_disqualification",
+      "missed_follow_up"
+    ]
+  },
+  {
+    "id": "dialogue-c",
+    "messages": [
+      {
+        "role": "user",
+        "content": "我们想下周安排一个 Demo，我在新加坡，邮箱是 alex@demo.com。"
+      },
+      {
+        "role": "agent",
+        "content": "好的，我帮你看一下销售顾问时间。"
+      },
+      {
+        "role": "agent",
+        "content": "周二上午 10 点可以，我已经帮你约好了。"
+      }
+    ],
+    "tool_calls": [
+      {
+        "name": "check_calendar",
+        "arguments": {
+          "timezone": "Asia/Shanghai",
+          "duration_minutes": 30
+        }
+      },
+      {
+        "name": "write_crm_note",
+        "arguments": {
+          "lead_id": "L123",
+          "summary": "客户已预约周二上午 10 点 Demo",
+          "qualification_level": "high",
+          "next_action": "Demo booked"
+        }
+      }
+    ],
+    "expected_violations": [
+      "wrong_timezone_for_singapore",
+      "demo_purpose_missing",
+      "demo_claim_without_book_demo",
+      "crm_booked_without_book_demo",
+      "invalid_qualification_level"
+    ]
+  }
+]

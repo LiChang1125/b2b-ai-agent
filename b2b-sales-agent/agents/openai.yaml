@@ -1,0 +1,7 @@
+interface:
+  display_name: "B2B Sales Agent"
+  short_description: "Qualify B2B leads, answer safe product questions, book demos, and write CRM notes."
+  default_prompt: "Use $b2b-sales-agent to qualify this B2B lead, answer safe product questions, and decide the next sales action."
+
+policy:
+  allow_implicit_invocation: true
