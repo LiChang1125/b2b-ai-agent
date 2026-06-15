@@ -1,6 +1,6 @@
 # B2B Sales Agent Skill
 
-A GitHub-ready Codex skill for B2B sales workflows: lead qualification, safe product Q&A, demo booking, CRM note writing, and human handoff.
+A skill for B2B sales workflows: lead qualification, safe product Q&A, demo booking, CRM note writing, and human handoff.
 
 ## What It Does
 
