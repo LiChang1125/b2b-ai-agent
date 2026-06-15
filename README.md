@@ -48,8 +48,7 @@ python scripts/validate_test_cases.py tests\fixtures\improved_agent_test_cases.j
 python scripts/evaluate_dialogue_policy.py tests\fixtures\problem_dialogues.json
 ```
 
-`problem_dialogues.json` contains negative regression cases for fabricated pricing, unsupported capability claims, premature disqualification, invalid timezone use, and claiming a demo was booked without `book_demo`.
-`improved_agent_test_cases.json` contains the 8+ structured cases used to compare the improved agent against weaker versions.
+
 
 ## Tool Assumptions
 
